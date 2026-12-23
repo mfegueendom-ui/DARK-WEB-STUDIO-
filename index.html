@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARK WEB STUDIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DARK<span>WEB</span></div>
+
+        <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+</nav>
+    </header>
+
+    <section id="accueil">
+        <h1>Bienvenue chez DARK WEB STUDIO</h1>
+
+        <p>
+            Nous créons des sites web modernes,
+            professionnels et adaptés à vos besoins.
+        </p>
+
+        <a href="#services" class="bouton">
+            Découvrir nos services
+        </a>
+    </section>
+
+    <section id="services">
+
+    <h2>Nos services</h2>
+
+    <div class="services-container">
+
+        <div class="carte">
+            <h3>🌐 Création de sites</h3>
+            <p>
+                Des sites modernes et professionnels
+                pour développer votre activité.
+            </p>
+        </div>
+
+        <div class="carte">
+            <h3>🎨 Design Web</h3>
+            <p>
+                Des designs élégants et adaptés
+                à tous les écrans.
+            </p>
+        </div>
+
+        <div class="carte">
+            <h3>⚡ Développement</h3>
+            <p>
+                Des solutions web adaptées
+                à vos besoins.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+      <section id="portfolio">
+
+    <h2>Nos réalisations</h2>
+
+    <div class="services-container">
+
+        <div class="carte">
+            <h3>🏪 Site Boutique</h3>
+            <p>
+                Un site moderne pour présenter
+                les produits d'une boutique.
+            </p>
+            <span>Projet de démonstration</span>
+        </div>
+
+        <div class="carte">
+            <h3>🍽️ Site Restaurant</h3>
+            <p>
+                Un site pour présenter les menus
+                et les services d'un restaurant.
+            </p>
+            <span>Projet de démonstration</span>
+        </div>
+
+        <div class="carte">
+            <h3>🏢 Site Entreprise</h3>
+            <p>
+                Une vitrine professionnelle
+                pour une entreprise.
+            </p>
+            <span>Projet de démonstration</span>
+        </div>
+
+    </div>
+
+</section>
+
+    <section id="apropos">
+        <h2>À propos</h2>
+        <p>
+            DARK WEB STUDIO accompagne les entreprises
+            dans leur présence sur Internet.
+        </p>
+    </section>
+
+    <section id="contact">
+
+    <h2>Contactez-nous</h2>
+
+    <div class="commande">
+
+    <h2>Commander un site web</h2>
+
+    <p>Parlez-nous de votre projet.</p>
+
+    <form id="commandeForm">
+
+        <input type="text"
+        id="nom"
+        placeholder="Votre nom"
+        required>
+
+        <input type="tel"
+        id="telephone"
+        placeholder="Votre téléphone"
+        required>
+
+        <select id="type" required>
+
+            <option value="">Type de site souhaité</option>
+
+            <option>Site vitrine</option>
+            <option>Site e-commerce</option>
+            <option>Site restaurant</option>
+            <option>Site entreprise</option>
+            <option>Autre projet</option>
+
+        </select>
+
+        <textarea id="message"
+        placeholder="Décrivez votre projet"
+        required></textarea>
+
+        <button type="submit">
+            Envoyer ma commande
+        </button>
+
+    </form>
+
+    </div>
+
+</section>
+
+    <footer>
+        © 2026 DARK WEB STUDIO - Tous droits réservés.
+    </footer>
+<script>
+
+document.getElementById("commandeForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let nom = document.getElementById("nom").value;
+
+    let telephone = document.getElementById("telephone").value;
+
+    let type = document.getElementById("type").value;
+
+    let message = document.getElementById("message").value;
+
+    let texte = "Bonjour DARK WEB STUDIO !\n\n"
+    + "Nom : " + nom + "\n"
+    + "Téléphone : " + telephone + "\n"
+    + "Type de site : " + type + "\n"
+    + "Projet : " + message;
+
+    let numero = "237641625610";
+
+    let url = "https://wa.me/" + numero
+    + "?text=" + encodeURIComponent(texte);
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+</body>
+</html>
