@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVAFORGE, création de sites web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#accueil">NOVAFORGE</a>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section id="accueil">
+    <h1>Votre idée, forgée en site web.</h1>
+    <p>Nous créons des sites modernes et professionnels, adaptés à votre activité et à tous les écrans.</p>
+    <a class="bouton" href="#contact">Commander mon site</a>
+  </section>
+
+  <section id="services">
+    <h2>Nos services</h2>
+    <dl>
+      <dt>Création de sites</dt><dd>Des sites professionnels pour développer votre activité.</dd>
+      <dt>Design web</dt><dd>Un style élégant, lisible sur téléphone comme sur ordinateur.</dd>
+      <dt>Développement</dt><dd>Des solutions web adaptées à vos besoins.</dd>
+    </dl>
+  </section>
+
+  <section id="portfolio">
+    <h2>Exemples de projets</h2>
+    <p>Ce sont des projets de démonstration.</p>
+    <div class="projets">
+      <article class="p1"><h3>Boutique</h3><p>Présenter les produits d'un commerce.</p></article>
+      <article class="p2"><h3>Restaurant</h3><p>Afficher les menus et les services.</p></article>
+      <article class="p3"><h3>Entreprise</h3><p>Une vitrine pour présenter votre société.</p></article>
+    </div>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+    <p>NOVAFORGE est une petite agence qui accompagne les entreprises dans leur présence sur Internet.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Commander un site</h2>
+    <p>Remplissez le formulaire, puis envoyez le message préparé dans WhatsApp.</p>
+    <form id="commande">
+      <label>Votre nom<input id="nom" required></label>
+      <label>Votre téléphone<input id="tel" type="tel" required></label>
+      <label>Type de site
+        <select id="type" required>
+          <option value="">Choisir</option>
+          <option>Site vitrine</option><option>Site e-commerce</option>
+          <option>Site restaurant</option><option>Site entreprise</option>
+          <option>Autre projet</option>
+        </select>
+      </label>
+      <label>Votre projet<textarea id="message" required></textarea></label>
+      <button class="bouton">Préparer mon message WhatsApp</button>
+    </form>
+  </section>
+</main>
+<footer>© 2026 NOVAFORGE</footer>
+<script>
+document.getElementById("commande").addEventListener("submit", function (e) {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const texte = "Bonjour NOVAFORGE !\n\nNom : " + v("nom") + "\nTéléphone : " + v("tel") +
+    "\nType de site : " + v("type") + "\nProjet : " + v("message");
+  window.location.href = "https://wa.me/237641625610?text=" + encodeURIComponent(texte);
+});
+</script>
+</body>
+</html>

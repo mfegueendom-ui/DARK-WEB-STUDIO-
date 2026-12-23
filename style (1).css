@@ -1,0 +1,35 @@
+:root{--nuit:#101a33;--acier:#1b2a4a;--braise:#ff7a1a;--or:#ffc24b;--texte:#eef1f8;--doux:#b6c0d9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--nuit);color:var(--texte);font:17px/1.65 system-ui,sans-serif}
+header,section,footer{padding-inline:max(22px,calc((100% - 960px)/2))}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:20px}
+a{color:inherit}
+.logo{font-weight:900;font-size:22px;text-decoration:none;border-bottom:4px solid var(--braise)}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--or)}
+section{padding-block:56px}
+#accueil{padding-block:72px 88px;background:linear-gradient(170deg,var(--nuit) 45%,#4a2130 75%,#a8431a);clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+h1{font-size:clamp(40px,10vw,76px);line-height:1.05;font-weight:900;max-width:11em;margin-bottom:22px;overflow-wrap:break-word}
+h2{font-size:30px;line-height:1.2;margin-bottom:18px}
+p{max-width:34em;color:var(--doux)}
+#accueil p{color:var(--texte)}
+.bouton{display:inline-block;margin-top:26px;background:var(--braise);color:var(--nuit);border:0;border-radius:4px;padding:15px 22px;font:700 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+dt{font-size:22px;font-weight:800;color:var(--or);border-top:1px solid #3a4b73;padding-top:20px}
+dd{color:var(--doux);padding:4px 0 22px}
+.projets{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+article{min-height:190px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;border-radius:4px}
+article p{color:var(--texte)}
+.p1{background:linear-gradient(150deg,#b8481a,#3d1c2c)}
+.p2{background:linear-gradient(150deg,#8c2f4b,#251d3d)}
+.p3{background:linear-gradient(150deg,#2f5d8c,#14213f)}
+#contact{background:var(--acier)}
+form{display:grid;gap:16px;max-width:520px;margin-top:24px}
+label{display:grid;gap:6px}
+input,select,textarea{width:100%;padding:14px;font:16px system-ui,sans-serif;background:var(--nuit);color:var(--texte);border:1px solid #4d6096;border-radius:4px}
+textarea{min-height:120px}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+footer{padding-block:28px;color:var(--doux)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:420px){nav{width:100%;justify-content:space-between;gap:8px;font-size:15px}}
